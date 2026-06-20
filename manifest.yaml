@@ -1,0 +1,23 @@
+name: 世界杯跨界翻译器
+version: 1.0.0
+language: zh-CN
+description: 外星人来了也能看懂世界杯
+category:
+  - sports
+  - education
+  - entertainment
+author: 麦极客 Maigic
+channels:
+  - 娱乐圈吃瓜版
+  - 热血番版
+  - 程序员版
+tasks:
+  - 比赛战报翻译
+  - 足球规则解释
+  - 球星人物介绍
+output_formats:
+  - 完整版（五段式）
+  - 精简分享版（四行）
+compatibility:
+  - 纯 Markdown + YAML，无任何可执行脚本
+  - 兼容所有 LLM 平台的 Skill 格式
